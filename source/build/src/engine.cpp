@@ -43,7 +43,7 @@
 //////////
 // Compilation switches for optional/extended engine features
 
-#if (!defined(__arm__) || defined(EDUKE32_GAMESTATION_GO)) && !defined(GEKKO)
+#if (!defined(__arm__) || defined(EDUKE32_GAMESTATION_GO) || defined(REDNUKEM_GAMESTATION_GO)) && !defined(GEKKO)
 // GameStation Go: the integer swall path lets a magnified wall sprite's start vplc go negative, which wraps to a blank column (vertical lines). The float path clamps it.
 # define HIGH_PRECISION_SPRITE
 #endif
